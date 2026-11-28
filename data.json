@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-27T18:06:39Z",
+  "generated_at": "2026-11-28T16:49:49Z",
   "window_days": 90,
   "engineers": [
     {
       "login": "Gilbert09",
       "avatar_url": "https://avatars.githubusercontent.com/u/1459269?v=4",
       "impact_score": 100.0,
-      "raw_score": 8933.8,
-      "total_commits": 3325,
+      "raw_score": 8991.8,
+      "total_commits": 3345,
       "commits_by_type": {
-        "fix": 1293,
-        "feat": 1853,
+        "feat": 1873,
+        "chore": 125,
+        "fix": 1292,
         "refactor": 28,
-        "chore": 124,
         "perf": 26,
         "ci": 1
       },
@@ -21,7 +21,7 @@
     {
       "login": "webjunkie",
       "avatar_url": "https://avatars.githubusercontent.com/u/59713?v=4",
-      "impact_score": 15.9,
+      "impact_score": 15.8,
       "raw_score": 1425.3,
       "total_commits": 699,
       "commits_by_type": {
@@ -38,52 +38,52 @@
       "rank": 2
     },
     {
-      "login": "puemos",
-      "avatar_url": "https://avatars.githubusercontent.com/u/13174025?v=4",
-      "impact_score": 14.4,
-      "raw_score": 1286.0,
-      "total_commits": 484,
+      "login": "Silthus",
+      "avatar_url": "https://avatars.githubusercontent.com/u/755327?v=4",
+      "impact_score": 14.3,
+      "raw_score": 1286.5,
+      "total_commits": 570,
       "commits_by_type": {
-        "fix": 178,
-        "feat": 267,
-        "perf": 12,
-        "chore": 22,
-        "refactor": 5
+        "feat": 231,
+        "fix": 204,
+        "chore": 114,
+        "refactor": 7,
+        "perf": 1,
+        "test": 11,
+        "docs": 2
       },
       "rank": 3
     },
     {
+      "login": "puemos",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13174025?v=4",
+      "impact_score": 14.3,
+      "raw_score": 1283.0,
+      "total_commits": 483,
+      "commits_by_type": {
+        "fix": 178,
+        "feat": 266,
+        "perf": 12,
+        "chore": 22,
+        "refactor": 5
+      },
+      "rank": 4
+    },
+    {
       "login": "pauldambra",
       "avatar_url": "https://avatars.githubusercontent.com/u/984817?v=4",
-      "impact_score": 14.1,
-      "raw_score": 1260.5,
-      "total_commits": 688,
+      "impact_score": 14.0,
+      "raw_score": 1263.5,
+      "total_commits": 690,
       "commits_by_type": {
-        "fix": 210,
+        "chore": 219,
+        "fix": 211,
         "feat": 136,
-        "chore": 218,
         "perf": 94,
         "refactor": 25,
         "revert": 1,
         "test": 3,
         "docs": 1
-      },
-      "rank": 4
-    },
-    {
-      "login": "Silthus",
-      "avatar_url": "https://avatars.githubusercontent.com/u/755327?v=4",
-      "impact_score": 13.5,
-      "raw_score": 1210.0,
-      "total_commits": 541,
-      "commits_by_type": {
-        "feat": 215,
-        "fix": 193,
-        "refactor": 7,
-        "chore": 112,
-        "perf": 1,
-        "test": 11,
-        "docs": 2
       },
       "rank": 5
     }
