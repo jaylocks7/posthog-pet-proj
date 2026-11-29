@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T16:49:49Z",
+  "generated_at": "2026-11-29T16:56:04Z",
   "window_days": 90,
   "engineers": [
     {
       "login": "Gilbert09",
       "avatar_url": "https://avatars.githubusercontent.com/u/1459269?v=4",
       "impact_score": 100.0,
-      "raw_score": 8991.8,
-      "total_commits": 3345,
+      "raw_score": 9054.8,
+      "total_commits": 3366,
       "commits_by_type": {
-        "feat": 1873,
+        "feat": 1894,
         "chore": 125,
         "fix": 1292,
         "refactor": 28,
@@ -21,13 +21,13 @@
     {
       "login": "webjunkie",
       "avatar_url": "https://avatars.githubusercontent.com/u/59713?v=4",
-      "impact_score": 15.8,
-      "raw_score": 1425.3,
-      "total_commits": 699,
+      "impact_score": 15.7,
+      "raw_score": 1425.8,
+      "total_commits": 696,
       "commits_by_type": {
-        "feat": 252,
-        "chore": 208,
-        "fix": 213,
+        "feat": 256,
+        "chore": 205,
+        "fix": 209,
         "refactor": 14,
         "docs": 1,
         "ci": 1,
@@ -40,13 +40,13 @@
     {
       "login": "Silthus",
       "avatar_url": "https://avatars.githubusercontent.com/u/755327?v=4",
-      "impact_score": 14.3,
-      "raw_score": 1286.5,
-      "total_commits": 570,
+      "impact_score": 14.8,
+      "raw_score": 1337.5,
+      "total_commits": 591,
       "commits_by_type": {
-        "feat": 231,
-        "fix": 204,
-        "chore": 114,
+        "feat": 244,
+        "fix": 208,
+        "chore": 118,
         "refactor": 7,
         "perf": 1,
         "test": 11,
@@ -57,12 +57,12 @@
     {
       "login": "puemos",
       "avatar_url": "https://avatars.githubusercontent.com/u/13174025?v=4",
-      "impact_score": 14.3,
-      "raw_score": 1283.0,
-      "total_commits": 483,
+      "impact_score": 14.1,
+      "raw_score": 1280.0,
+      "total_commits": 482,
       "commits_by_type": {
         "fix": 178,
-        "feat": 266,
+        "feat": 265,
         "perf": 12,
         "chore": 22,
         "refactor": 5
@@ -72,7 +72,7 @@
     {
       "login": "pauldambra",
       "avatar_url": "https://avatars.githubusercontent.com/u/984817?v=4",
-      "impact_score": 14.0,
+      "impact_score": 13.9,
       "raw_score": 1263.5,
       "total_commits": 690,
       "commits_by_type": {
