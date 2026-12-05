@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-04T16:55:14Z",
+  "generated_at": "2026-12-05T17:03:40Z",
   "window_days": 90,
   "engineers": [
     {
       "login": "Gilbert09",
       "avatar_url": "https://avatars.githubusercontent.com/u/1459269?v=4",
       "impact_score": 100.0,
-      "raw_score": 9881.6,
-      "total_commits": 3668,
+      "raw_score": 9880.1,
+      "total_commits": 3663,
       "commits_by_type": {
-        "chore": 137,
-        "feat": 2095,
-        "fix": 1380,
+        "feat": 2113,
+        "fix": 1358,
+        "chore": 136,
         "docs": 1,
         "ci": 2,
         "refactor": 29,
@@ -22,14 +22,14 @@
     {
       "login": "Silthus",
       "avatar_url": "https://avatars.githubusercontent.com/u/755327?v=4",
-      "impact_score": 15.5,
-      "raw_score": 1533.0,
-      "total_commits": 673,
+      "impact_score": 15.6,
+      "raw_score": 1545.0,
+      "total_commits": 678,
       "commits_by_type": {
-        "feat": 286,
+        "feat": 289,
+        "chore": 131,
+        "fix": 233,
         "test": 12,
-        "chore": 130,
-        "fix": 232,
         "revert": 2,
         "refactor": 8,
         "perf": 1,
@@ -60,32 +60,29 @@
       "login": "puemos",
       "avatar_url": "https://avatars.githubusercontent.com/u/13174025?v=4",
       "impact_score": 13.2,
-      "raw_score": 1309.5,
-      "total_commits": 493,
+      "raw_score": 1308.5,
+      "total_commits": 492,
       "commits_by_type": {
         "fix": 180,
         "feat": 273,
         "chore": 23,
         "perf": 12,
-        "refactor": 5
+        "refactor": 4
       },
       "rank": 4
     },
     {
-      "login": "pauldambra",
-      "avatar_url": "https://avatars.githubusercontent.com/u/984817?v=4",
-      "impact_score": 12.3,
-      "raw_score": 1214.0,
-      "total_commits": 669,
+      "login": "dmarchuk",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8395106?v=4",
+      "impact_score": 12.2,
+      "raw_score": 1202.0,
+      "total_commits": 455,
       "commits_by_type": {
-        "chore": 215,
-        "fix": 208,
-        "perf": 92,
-        "feat": 124,
-        "refactor": 25,
-        "revert": 1,
-        "test": 3,
-        "docs": 1
+        "feat": 247,
+        "fix": 172,
+        "chore": 26,
+        "perf": 8,
+        "refactor": 2
       },
       "rank": 5
     }
