@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:24:59Z",
+  "generated_at": "2026-12-12T23:59:10Z",
   "window_days": 90,
   "engineers": [
     {
@@ -40,11 +40,11 @@
     {
       "login": "webjunkie",
       "avatar_url": "https://avatars.githubusercontent.com/u/59713?v=4",
-      "impact_score": 14.2,
-      "raw_score": 1436.3,
-      "total_commits": 699,
+      "impact_score": 14.1,
+      "raw_score": 1430.3,
+      "total_commits": 697,
       "commits_by_type": {
-        "feat": 267,
+        "feat": 265,
         "chore": 206,
         "fix": 200,
         "docs": 2,
