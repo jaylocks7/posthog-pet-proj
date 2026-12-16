@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T03:41:19Z",
+  "generated_at": "2026-12-16T18:52:48Z",
   "window_days": 90,
   "engineers": [
     {
       "login": "Gilbert09",
       "avatar_url": "https://avatars.githubusercontent.com/u/1459269?v=4",
       "impact_score": 100.0,
-      "raw_score": 9812.6,
-      "total_commits": 3636,
+      "raw_score": 9740.1,
+      "total_commits": 3607,
       "commits_by_type": {
-        "feat": 2135,
-        "chore": 134,
-        "fix": 1301,
+        "feat": 2123,
+        "chore": 131,
+        "fix": 1287,
         "refactor": 39,
         "docs": 1,
         "ci": 2,
@@ -22,7 +22,7 @@
     {
       "login": "Silthus",
       "avatar_url": "https://avatars.githubusercontent.com/u/755327?v=4",
-      "impact_score": 16.6,
+      "impact_score": 16.8,
       "raw_score": 1633.0,
       "total_commits": 719,
       "commits_by_type": {
@@ -40,13 +40,13 @@
     {
       "login": "webjunkie",
       "avatar_url": "https://avatars.githubusercontent.com/u/59713?v=4",
-      "impact_score": 13.7,
-      "raw_score": 1346.8,
-      "total_commits": 658,
+      "impact_score": 13.6,
+      "raw_score": 1322.8,
+      "total_commits": 646,
       "commits_by_type": {
-        "feat": 254,
-        "chore": 198,
-        "fix": 183,
+        "feat": 250,
+        "chore": 194,
+        "fix": 179,
         "docs": 2,
         "refactor": 11,
         "ci": 1,
@@ -59,12 +59,12 @@
     {
       "login": "puemos",
       "avatar_url": "https://avatars.githubusercontent.com/u/13174025?v=4",
-      "impact_score": 12.6,
-      "raw_score": 1240.0,
-      "total_commits": 468,
+      "impact_score": 12.7,
+      "raw_score": 1234.5,
+      "total_commits": 466,
       "commits_by_type": {
-        "fix": 173,
-        "feat": 256,
+        "fix": 172,
+        "feat": 255,
         "chore": 23,
         "perf": 12,
         "refactor": 4
@@ -75,12 +75,12 @@
       "login": "dmarchuk",
       "avatar_url": "https://avatars.githubusercontent.com/u/8395106?v=4",
       "impact_score": 12.1,
-      "raw_score": 1191.0,
-      "total_commits": 450,
+      "raw_score": 1179.0,
+      "total_commits": 445,
       "commits_by_type": {
-        "feat": 250,
-        "fix": 164,
-        "chore": 26,
+        "feat": 247,
+        "fix": 163,
+        "chore": 25,
         "perf": 8,
         "refactor": 2
       },
