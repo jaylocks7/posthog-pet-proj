@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T14:55:12Z",
+  "generated_at": "2026-12-19T14:02:13Z",
   "window_days": 90,
   "engineers": [
     {
       "login": "Gilbert09",
       "avatar_url": "https://avatars.githubusercontent.com/u/1459269?v=4",
       "impact_score": 100.0,
-      "raw_score": 9615.1,
-      "total_commits": 3559,
+      "raw_score": 9595.1,
+      "total_commits": 3549,
       "commits_by_type": {
-        "feat": 2109,
-        "chore": 130,
+        "feat": 2103,
+        "chore": 126,
         "fix": 1254,
         "refactor": 39,
         "docs": 1,
@@ -40,7 +40,7 @@
     {
       "login": "webjunkie",
       "avatar_url": "https://avatars.githubusercontent.com/u/59713?v=4",
-      "impact_score": 13.5,
+      "impact_score": 13.6,
       "raw_score": 1300.8,
       "total_commits": 633,
       "commits_by_type": {
@@ -60,10 +60,10 @@
       "login": "puemos",
       "avatar_url": "https://avatars.githubusercontent.com/u/13174025?v=4",
       "impact_score": 12.7,
-      "raw_score": 1222.5,
-      "total_commits": 462,
+      "raw_score": 1220.0,
+      "total_commits": 461,
       "commits_by_type": {
-        "fix": 172,
+        "fix": 171,
         "feat": 251,
         "chore": 23,
         "perf": 12,
