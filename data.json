@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-30T16:12:55Z",
+  "generated_at": "2026-12-31T16:16:18Z",
   "window_days": 90,
   "engineers": [
     {
       "login": "Gilbert09",
       "avatar_url": "https://avatars.githubusercontent.com/u/1459269?v=4",
       "impact_score": 100.0,
-      "raw_score": 8494.1,
-      "total_commits": 3123,
+      "raw_score": 8369.1,
+      "total_commits": 3072,
       "commits_by_type": {
-        "feat": 1920,
-        "chore": 100,
-        "fix": 1044,
+        "feat": 1900,
+        "chore": 94,
+        "fix": 1020,
         "refactor": 39,
         "docs": 1,
         "ci": 2,
-        "perf": 17
+        "perf": 16
       },
       "rank": 1
     },
     {
       "login": "Silthus",
       "avatar_url": "https://avatars.githubusercontent.com/u/755327?v=4",
-      "impact_score": 19.1,
-      "raw_score": 1621.5,
-      "total_commits": 713,
+      "impact_score": 19.3,
+      "raw_score": 1616.5,
+      "total_commits": 711,
       "commits_by_type": {
-        "fix": 247,
+        "fix": 245,
         "feat": 299,
         "refactor": 14,
         "test": 15,
@@ -40,13 +40,13 @@
     {
       "login": "webjunkie",
       "avatar_url": "https://avatars.githubusercontent.com/u/59713?v=4",
-      "impact_score": 12.7,
-      "raw_score": 1079.3,
-      "total_commits": 499,
+      "impact_score": 12.8,
+      "raw_score": 1068.3,
+      "total_commits": 494,
       "commits_by_type": {
-        "feat": 217,
-        "chore": 127,
-        "fix": 140,
+        "feat": 216,
+        "chore": 126,
+        "fix": 137,
         "docs": 2,
         "refactor": 10,
         "ci": 1,
@@ -58,13 +58,13 @@
     {
       "login": "jzhu13",
       "avatar_url": "https://avatars.githubusercontent.com/u/14828329?v=4",
-      "impact_score": 12.4,
-      "raw_score": 1054.3,
-      "total_commits": 398,
+      "impact_score": 12.6,
+      "raw_score": 1050.8,
+      "total_commits": 396,
       "commits_by_type": {
-        "feat": 258,
+        "feat": 257,
         "fix": 103,
-        "chore": 27,
+        "chore": 26,
         "ci": 1,
         "refactor": 9
       },
@@ -73,13 +73,13 @@
     {
       "login": "rafaeelaudibert",
       "avatar_url": "https://avatars.githubusercontent.com/u/32079912?v=4",
-      "impact_score": 12.2,
-      "raw_score": 1039.0,
-      "total_commits": 429,
+      "impact_score": 12.3,
+      "raw_score": 1033.0,
+      "total_commits": 427,
       "commits_by_type": {
         "fix": 131,
         "perf": 2,
-        "feat": 222,
+        "feat": 220,
         "docs": 2,
         "chore": 63,
         "refactor": 9
