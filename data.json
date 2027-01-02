@@ -1,28 +1,28 @@
 {
-  "generated_at": "2027-01-01T16:34:03Z",
+  "generated_at": "2027-01-02T15:18:05Z",
   "window_days": 90,
   "engineers": [
     {
       "login": "Gilbert09",
       "avatar_url": "https://avatars.githubusercontent.com/u/1459269?v=4",
       "impact_score": 100.0,
-      "raw_score": 8343.6,
-      "total_commits": 3063,
+      "raw_score": 8299.1,
+      "total_commits": 3047,
       "commits_by_type": {
-        "feat": 1894,
+        "feat": 1884,
         "chore": 94,
-        "fix": 1017,
+        "fix": 1012,
         "refactor": 39,
         "docs": 1,
         "ci": 2,
-        "perf": 16
+        "perf": 15
       },
       "rank": 1
     },
     {
       "login": "Silthus",
       "avatar_url": "https://avatars.githubusercontent.com/u/755327?v=4",
-      "impact_score": 19.4,
+      "impact_score": 19.5,
       "raw_score": 1616.5,
       "total_commits": 711,
       "commits_by_type": {
@@ -56,6 +56,21 @@
       "rank": 3
     },
     {
+      "login": "jzhu13",
+      "avatar_url": "https://avatars.githubusercontent.com/u/14828329?v=4",
+      "impact_score": 12.4,
+      "raw_score": 1028.8,
+      "total_commits": 387,
+      "commits_by_type": {
+        "feat": 251,
+        "fix": 102,
+        "chore": 25,
+        "ci": 1,
+        "refactor": 8
+      },
+      "rank": 4
+    },
+    {
       "login": "rafaeelaudibert",
       "avatar_url": "https://avatars.githubusercontent.com/u/32079912?v=4",
       "impact_score": 12.4,
@@ -68,21 +83,6 @@
         "docs": 2,
         "chore": 63,
         "refactor": 9
-      },
-      "rank": 4
-    },
-    {
-      "login": "jzhu13",
-      "avatar_url": "https://avatars.githubusercontent.com/u/14828329?v=4",
-      "impact_score": 12.3,
-      "raw_score": 1028.8,
-      "total_commits": 387,
-      "commits_by_type": {
-        "feat": 251,
-        "fix": 102,
-        "chore": 25,
-        "ci": 1,
-        "refactor": 8
       },
       "rank": 5
     }
